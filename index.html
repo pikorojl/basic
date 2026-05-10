@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="basic — Catálogo exclusivo de relojes de las mejores marcas del mundo.">
+  <title>basic | Relojes de Lujo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <div class="pre-logo" id="preLogo">basic<span style="color:#c8a96e">.</span></div>
+  <div class="pre-bar"></div>
+</div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="#" class="nav-logo" id="navLogo">basic<span>.</span></a>
+    <ul class="nav-links" id="navLinks"></ul>
+    <a href="#catalogo" class="nav-cta">Ver Catálogo</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MENÚ MÓVIL -->
+<div class="mobile-menu" id="mobileMenu"></div>
+
+<!-- HERO SLIDER — Los slides se cargan dinámicamente desde la configuración del admin -->
+<section id="hero">
+  <div class="swiper swiper-hero">
+    <div class="swiper-wrapper" id="heroWrapper">
+      <!-- JS construye los slides desde SITE_CONFIG.heroSlides -->
+    </div>
+    <div class="swiper-pagination" style="bottom:60px"></div>
+  </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<div class="beneficios-bar">
+  <div class="beneficios-inner">
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-shield-alt"></i></div>
+      <div><div class="ben-titulo">Compra Segura</div><div class="ben-desc">Tus datos están protegidos con encriptación de alto nivel.</div></div>
+    </div>
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-check-circle"></i></div>
+      <div><div class="ben-titulo">Productos Originales</div><div class="ben-desc">100% auténticos con garantía oficial de fábrica.</div></div>
+    </div>
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-truck"></i></div>
+      <div><div class="ben-titulo">ENVÍOS A TODO HONDURAS</div><div class="ben-desc">Entrega rápida y segura a todo el país.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- MARCAS -->
+
+<section id="marcas">
+  <div class="marquee-track" id="marqueeTrack"></div>
+</section>
+
+<!-- CATÁLOGO: Split + Marcas -->
+<section id="catalogo">
+
+  <!-- Split diagonal (hasta 4 paneles) -->
+  <div class="split-section" id="splitSection">
+    <!-- Panel 1 -->
+    <div class="split-panel sp-1" id="splitPanel1" data-panel="1">
+      <div class="split-bg" id="splitBg1" style="background-image:url('images/hero-relojes.jpg')"></div>
+      <div class="split-overlay"></div>
+      <div class="split-content">
+        <div class="split-label">Colección</div>
+        <div class="split-title" id="splitTitle1">RELOJES</div>
+        <div class="split-cta">Explorar marcas <i class="fas fa-arrow-right"></i></div>
+      </div>
+    </div>
+    <!-- Panel 2 -->
+    <div class="split-panel sp-2" id="splitPanel2" data-panel="2">
+      <div class="split-bg" id="splitBg2" style="background-image:url('images/hero-perfumes.jpg')"></div>
+      <div class="split-overlay"></div>
+      <div class="split-content">
+        <div class="split-label">Colección</div>
+        <div class="split-title" id="splitTitle2">PERFUMES</div>
+        <div class="split-cta">Explorar marcas <i class="fas fa-arrow-right"></i></div>
+      </div>
+    </div>
+    <!-- Panel 3 -->
+    <div class="split-panel sp-3" id="splitPanel3" data-panel="3" style="display:none">
+      <div class="split-bg" id="splitBg3"></div>
+      <div class="split-overlay"></div>
+      <div class="split-content">
+        <div class="split-label">Colección</div>
+        <div class="split-title" id="splitTitle3"></div>
+        <div class="split-cta">Explorar marcas <i class="fas fa-arrow-right"></i></div>
+      </div>
+    </div>
+    <!-- Panel 4 -->
+    <div class="split-panel sp-4" id="splitPanel4" data-panel="4" style="display:none">
+      <div class="split-bg" id="splitBg4"></div>
+      <div class="split-overlay"></div>
+      <div class="split-content">
+        <div class="split-label">Colección</div>
+        <div class="split-title" id="splitTitle4"></div>
+        <div class="split-cta">Explorar marcas <i class="fas fa-arrow-right"></i></div>
+      </div>
+    </div>
+    <!-- Ícono central -->
+    <div class="split-icon"><i class="fas fa-chevron-left"></i><i class="fas fa-chevron-right"></i></div>
+  </div>
+
+
+  <!-- Sección de marcas (aparece al seleccionar categoría) -->
+  <div class="brand-section" id="brandSection">
+    <div class="container">
+      <div class="brand-section-header">
+        <button class="back-btn" id="backToSplit"><i class="fas fa-arrow-left"></i> Volver</button>
+        <div>
+          <span class="section-label" id="brandSectionLabel"></span>
+          <h2 class="section-title" id="brandSectionTitle"></h2>
+        </div>
+      </div>
+      <div class="brand-grid" id="brandGrid"></div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- NOSOTROS -->
+<section id="nosotros">
+  <div class="container nosotros-grid">
+    <div class="nos-text">
+      <span class="section-label scroll-reveal" id="nosotrosLabel">Quiénes Somos</span>
+      <h2 class="scroll-reveal" id="nosotrosTitulo">Pasión por lo<br><em style="font-style:italic;color:var(--gold)">Auténtico</em></h2>
+      <div class="divider scroll-reveal" style="margin:18px 0"></div>
+      <p class="scroll-reveal" id="nosotrosDesc1">Somos un catálogo especializado en relojes de las marcas más reconocidas del mundo.</p>
+      <p class="scroll-reveal" id="nosotrosDesc2">Nuestra misión es conectarte con los timepieces que mejor expresan tu personalidad.</p>
+      <div class="stats-row scroll-reveal">
+        <div class="stat"><h3 id="statProds">0</h3><p>Productos</p></div>
+        <div class="stat"><h3 id="statBrands">0</h3><p>Marcas</p></div>
+        <div class="stat"><h3>100%</h3><p>Auténticos</p></div>
+      </div>
+    </div>
+    <div class="nos-img-wrap scroll-reveal">
+      <img id="nosotrosImg" src="images/hero-relojes.jpg" alt="Reloj de lujo" style="object-position:right center">
+      <div class="nos-img-accent"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <div class="container">
+    <div class="contacto-header scroll-reveal">
+      <span class="section-label">Escríbenos</span>
+      <h2 class="section-title">Contacto</h2>
+      <div class="divider"></div>
+      <p style="color:var(--text2);margin-top:10px">¿Tienes alguna pregunta sobre un producto? Estamos para ayudarte.</p>
+    </div>
+    <div class="contacto-grid">
+      <!-- Info -->
+      <div class="contact-info scroll-reveal">
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+          <div><h4>WhatsApp</h4><p id="ctWa">+500 0000-0000</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+          <div><h4>Email</h4><p id="ctEmail">contacto@danielvfsite.com</p></div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div><h4>Ubicación</h4><p id="ctDir">Tu ciudad, tu país</p></div>
+        </div>
+        <div>
+          <h4 style="font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--text2);margin-bottom:14px">Síguenos</h4>
+          <div class="social-row">
+            <a href="#" class="social-icon" id="linkIG"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" id="linkFB"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-icon" id="linkWA2"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <!-- Formulario -->
+      <form class="contact-form scroll-reveal" id="contactForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cNombre">Nombre</label>
+            <input type="text" id="cNombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" placeholder="tu@email.com" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="cAsunto">Producto de interés</label>
+          <select id="cAsunto">
+            <option value="">— Selecciona una categoría —</option>
+            <option>Relojes</option>
+            <option>Perfumes</option>
+            <option>Consulta general</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="cMensaje">Mensaje</label>
+          <textarea id="cMensaje" placeholder="¿En qué podemos ayudarte?" required></textarea>
+        </div>
+        <div class="form-msg" id="formMsg"></div>
+        <button type="submit" class="btn btn-solid" style="align-self:flex-start"><span>Enviar Mensaje</span> <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo" id="footerLogo">basic<span>.</span></a>
+        <p id="footerSlogan">Elegancia que se lleva. Esencia que perdura.</p>
+        <div class="social-row" style="margin-top:20px">
+          <a href="#" class="social-icon" id="ftIG"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="social-icon" id="ftFB"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="social-icon" id="ftWA"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="#catalogo">Todos los productos</a></li>
+          <li><a href="#catalogo" data-cat="relojes">Relojes</a></li>
+          <li><a href="#catalogo" data-cat="perfumes">Perfumes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="#nosotros">Quiénes somos</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="admin.html" target="_blank">Panel Admin</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Todos los derechos reservados <span id="yr"></span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL PRODUCTO -->
+<div class="modal-bg" id="productModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="modal-img"><img id="modalImg" src="" alt="Producto"></div>
+    <div class="modal-info">
+      <div class="modal-brand" id="modalBrand"></div>
+      <h2 class="modal-name" id="modalName"></h2>
+      <div class="modal-sub" id="modalSub"></div>
+      <div class="modal-line"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-price" id="modalPrice"></div>
+      <a href="#" class="btn btn-solid" id="modalWA"><span>Consultar por WhatsApp</span> <i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="#" class="wa-btn" id="waFloat" target="_blank" rel="noopener">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tooltip">¡Escríbenos!</span>
+</a>
+
+<!-- SCRIPTS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="data/products.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

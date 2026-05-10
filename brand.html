@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Colección exclusiva de relojes de lujo — basic">
+  <title>Marca | basic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <div class="container nav-inner">
+    <a href="index.html" class="nav-logo" id="navLogo">basic<span>.</span></a>
+    <ul class="nav-links" id="navLinks"></ul>
+    <a href="index.html#catalogo" class="nav-cta">Ver Catálogo</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MENÚ MÓVIL -->
+<div class="mobile-menu" id="mobileMenu"></div>
+</div>
+
+<!-- HERO DE MARCA -->
+<section id="brandHero">
+  <div class="brand-hero-bg" id="brandHeroBg"></div>
+  <div class="brand-hero-overlay"></div>
+  <div class="brand-hero-content">
+    <a href="javascript:history.back()" class="brand-back"><i class="fas fa-arrow-left"></i> Volver al catálogo</a>
+    <div class="hero-label" id="brandCatLabel" style="display:flex;align-items:center;gap:12px"></div>
+    <h1 class="brand-hero-name" id="brandHeroName"></h1>
+    <p class="brand-hero-desc" id="brandHeroDesc"></p>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<div class="beneficios-bar">
+  <div class="beneficios-inner">
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-shield-alt"></i></div>
+      <div><div class="ben-titulo">Compra Segura</div><div class="ben-desc">Tus datos están protegidos con encriptación de alto nivel.</div></div>
+    </div>
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-check-circle"></i></div>
+      <div><div class="ben-titulo">Productos Originales</div><div class="ben-desc">100% auténticos con garantía oficial de fábrica.</div></div>
+    </div>
+    <div class="beneficio-item">
+      <div class="ben-icon"><i class="fas fa-truck"></i></div>
+      <div><div class="ben-titulo">ENVÍOS A TODO HONDURAS</div><div class="ben-desc">Entrega rápida y segura a todo el país.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- PRODUCTOS DE LA MARCA -->
+<section id="brandProducts">
+  <div class="container">
+    <div class="brand-products-header">
+      <div>
+        <span class="section-label" id="brandProductsLabel"></span>
+        <h2 class="section-title" id="brandProductsTitle"></h2>
+      </div>
+      <span class="brand-count" id="brandCount"></span>
+    </div>
+    <div class="products-grid" id="brandProductsGrid"></div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo" id="footerLogo">basic<span>.</span></a>
+        <p id="footerSlogan">Elegancia que se lleva. Esencia que perdura.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Catálogo</h4>
+        <ul>
+          <li><a href="index.html#catalogo">Todos</a></li>
+          <li><a href="index.html" data-cat="relojes">Relojes</a></li>
+          <li><a href="index.html" data-cat="perfumes">Perfumes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Información</h4>
+        <ul>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Todos los derechos reservados <span id="yr"></span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- MODAL PRODUCTO -->
+<div class="modal-bg" id="productModal">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+    <div class="modal-img"><img id="modalImg" src="" alt="Producto"></div>
+    <div class="modal-info">
+      <div class="modal-brand" id="modalBrand"></div>
+      <h2 class="modal-name" id="modalName"></h2>
+      <div class="modal-sub" id="modalSub"></div>
+      <div class="modal-line"></div>
+      <p class="modal-desc" id="modalDesc"></p>
+      <div class="modal-price" id="modalPrice"></div>
+      <a href="#" class="btn btn-solid" id="modalWA"><span>Consultar por WhatsApp</span> <i class="fab fa-whatsapp"></i></a>
+    </div>
+  </div>
+</div>
+
+<!-- WHATSAPP FLOTANTE -->
+<a href="#" class="wa-btn" id="waFloat" target="_blank" rel="noopener">
+  <i class="fab fa-whatsapp"></i>
+  <span class="wa-tooltip">¡Escríbenos!</span>
+</a>
+
+<script src="data/products.js"></script>
+<script src="js/brand.js"></script>
+</body>
+</html>
